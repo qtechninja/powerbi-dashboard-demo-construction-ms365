@@ -1,0 +1,19 @@
+{
+  "name": "PowerBI Dashboard Demo — Construction & MS365",
+  "slug": "powerbi-dashboard-demo-construction-ms365",
+  "created_at": "2026-04-24T20:20:31.939Z",
+  "stack": {
+    "frontend": "React + Vite + Tailwind CSS",
+    "backend": "Node.js + Express",
+    "database": "SQLite",
+    "testing": "Playwright",
+    "deployment": "Render"
+  },
+  "urls": {
+    "frontend_local": "http://localhost:5173",
+    "backend_local": "http://localhost:3001",
+    "frontend_prod": "https://powerbi-dashboard-demo-construction-ms365-web.onrender.com",
+    "backend_prod": "https://powerbi-dashboard-demo-construction-ms365-api.onrender.com"
+  },
+  "status": "scaffolded"
+}
